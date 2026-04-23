@@ -33,6 +33,9 @@ VLM_BACKEND = "qwen"
 OPENAI_API_KEY = ""
 MODEL = "gpt-4o"
 
+GOOGLE_API_KEY = ""
+MODEL_NAME = "gemini-2.5-flash"
+
 # Qwen (local, 4090-friendly). 7B is bf16 ~15GB; drop to 3B if VRAM is tight.
 QWEN_MODEL_ID = "Qwen/Qwen2.5-VL-7B-Instruct"
 QWEN_LOCAL_DIR = ROOT / "models" / "Qwen2.5-VL-7B-Instruct"
