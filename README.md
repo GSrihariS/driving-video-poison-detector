@@ -2,6 +2,26 @@
 
 This pipeline uses Google's `google-genai` SDK and the Gemini VLM model to analyze video content, evaluate multi-level dataset poisoning attacks (Semantic, Logical, Decision), and generate normalized JSON assessment records.
 
+> [!IMPORTANT]
+> ## Academic Integrity
+>
+> This repository contains my implementation and work for an academic
+> course project at NTU Singapore.
+>
+> If you use any ideas, code, or material from this repository in an
+> academic submission, please provide appropriate attribution and citations
+> as required by the course, instructor, and institution.
+>
+> **NTU's Academic Integrity and Plagiarism Rules must be strictly followed.**
+> I do not permit this repository to be submitted, in whole or in part, as
+> another student's original work.
+>
+> Users are solely responsible for ensuring that their use of this
+> repository complies with NTU's academic-integrity and plagiarism
+> requirements. I will not be held responsible for any academic-integrity
+> or plagiarism violations resulting from the use or misuse of this
+> repository.
+
 ---
 
 Note : This branch from my fork of the repo contains my specific contribution to the project apart from manual dataset annotation. The README file describes the specific pipeline developed to evaluate videos using Gemini 2.5 Flash model. In this particular project, the given dataset was manually annotated by three human evaluators whose evaluations were combined, followed by VLM based evaluation of the same videos. Both the evaluations were compared, resulting in 77.8% accuracy and 75.0% F1 score.
